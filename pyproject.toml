@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-dev = [
+debug = [
     "pytest>=8.4.0",
 ]
 
